@@ -1,4 +1,4 @@
-### 1. Verstuur het incassobestand ## naar de bank
+### 1. Verstuur het incassobestand naar de bank
 * Controleer de wijzigingen t.o.v. de maand
 
 ### 2. Download de banktransacties en importeer deze in SPAS
