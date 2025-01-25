@@ -19,6 +19,5 @@
 ### 7. Controleer de jaarrapportage
 * Zijn de bedragen herkenbaar?
 * Komt het eindtotaal overeen met die van de bank?
-* 
 
 
