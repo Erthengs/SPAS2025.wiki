@@ -5,8 +5,8 @@
 * Controleer of het saldo in SPAS overeenkomt met die van de bank
 
 ### 3. Categoriseer **alle** banktransacties
-* Ontvangen bedragen: t.b.v. de uitkeringslijst (extra giften)
-* Uitbetaalde bedragen: t.b.v. matching met de uitkeringslijsten en daarmee het actualiseren van de tussenrekening
+* Ontvangen bedragen: t.b.v. de nieuw te maken uitkeringslijsten (extra giften), zie **stap 5**
+* Uitbetaalde bedragen: t.b.v. matching met de uitkeringslijsten van de vorige maand en daarmee het actualiseren van de tussenrekening
 
 ### 4. Verricht eventuele interne boekingen (interne giften van de stichting)
 
