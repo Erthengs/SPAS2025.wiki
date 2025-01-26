@@ -1,5 +1,5 @@
 ### 1. Verstuur het incassobestand naar de bank
-* Controleer de wijzigingen t.o.v. de maand
+* Controleer de wijzigingen t.o.v. de vorige maand
 
 ### 2. Download de banktransacties en importeer deze in SPAS
 * Controleer of het saldo in SPAS overeenkomt met die van de bank
