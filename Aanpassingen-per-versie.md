@@ -1,8 +1,8 @@
-## Huidige versie: 3.0 (10-2-2025)
+## Huidige versie: 3.0 (9-3-2025)
 ### Versie 3.0 Nieuwe functionaliteit
-* Pagina "Uitkering" opnieuw ingericht en efficienter gemaakt 
-* Aanpassing 2
+* Pagina "Uitkering" opnieuw ontworpen en ingericht
+* Pagina "Bank" opnieuw ontworpen en ingericht
 
 ### Versie 3.0 Bug fixes
-* Bug fix 1
+* Locatiebepaling ingebouwd voor uitkeringsformulieren waardoor geen foutmelding meer verschijnt als de vorige opslaglocatie niet geldig is
 * bug fix 2
