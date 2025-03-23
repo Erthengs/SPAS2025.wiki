@@ -5,4 +5,4 @@
 
 ### Versie 3.0 Bug fixes
 * Locatiebepaling ingebouwd voor uitkeringsformulieren waardoor geen foutmelding meer verschijnt als de vorige opslaglocatie niet geldig is
-* bug fix 2
+* Combobox button hersteld
