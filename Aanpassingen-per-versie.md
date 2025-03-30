@@ -1,4 +1,4 @@
-## Huidige versie: 3.0 (9-3-2025)
+## Huidige versie: 3.0 (30-3-2025)
 ### Versie 3.0 Nieuwe functionaliteit
 * Pagina "Uitkering" opnieuw ontworpen en ingericht
 * Pagina "Bank" opnieuw ontworpen en ingericht
