@@ -1,4 +1,7 @@
-## Huidige versie: 3.0 (30-3-2025)
+## Huidige versie: 3.1 (14-5-2025)
+### Versie 3.1 Bug fixes
+* Boekingen: combobox voor het selecteren van het doelaccount hersteld (bevat nu ook accounts waarvoor nog geen journaalboeking is gemaakt
+* Login: Check op nieuwe datum: als er een nieuwe versie is ontdekt bij het inloggen, wordt in My.Settings de datum geactualiseerd
 ### Versie 3.0 Nieuwe functionaliteit
 * Pagina "Uitkering" opnieuw ontworpen en ingericht
 * Pagina "Bank" opnieuw ontworpen en ingericht
