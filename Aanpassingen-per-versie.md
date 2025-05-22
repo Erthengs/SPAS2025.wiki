@@ -1,4 +1,6 @@
-## Huidige versie: 3.101 (16-5-2025)
+## Huidige versie: 3.102 (22-5-2025)
+### Versie 3.102 Bug fixes
+* Laden van comboboxes aangepast zodat het achterliggende id (niet zichtbaar) altijd correct is
 ### Versie 3.101 Bug fixes
 * Schermweergave aangepast
 ### Versie 3.1 Bug fixes
