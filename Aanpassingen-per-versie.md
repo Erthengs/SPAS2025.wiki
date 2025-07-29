@@ -1,4 +1,8 @@
-## Huidige versie: 3.102 (22-5-2025)
+## Huidige versie: 3.103 (29-7-2025)
+### Versie 3.102 Bug fixes
+* Bug met Comboboxes in Basisadministratie hersteld door het id in een verborgen label vast te houden
+* Bug hersteld met betrekking tot de accountkeuze van interne contracten
+* Keuzelijst rechts in basisadministratie verbreed zodat tekst beter zichtbaar wordt. 
 ### Versie 3.102 Bug fixes
 * Laden van comboboxes aangepast zodat het achterliggende id (niet zichtbaar) altijd correct is
 ### Versie 3.101 Bug fixes
