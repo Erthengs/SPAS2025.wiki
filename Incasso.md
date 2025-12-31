@@ -11,7 +11,7 @@ Het is ook mogelijk eerder aangemaakte incasso-opdrachten te bekijken en te verw
 ## Aanmaken en inzien: <img width="225" height="205" alt="image" 
 src="https://github.com/user-attachments/assets/a2b70229-9bc1-436e-b225-a6d49964f635" />
 * Rekening: de bankrekening van waaruit de automatische incasso is uitgevoerd. Alleen rekeningen waar de incassant-id en BIC is ingevoerd in Basisadministratie->Bankrekening worden getoond
-* Incasso: hier kunt ueen bestaande incasso openen, indien aanwezig, of een nieuwe incasso aanmaken. Als u deze optie selecteert wordt u gevraagd om incassodatum op te geven:
+* Incasso: hier kunt u een bestaande incasso openen, indien aanwezig, of een nieuwe incasso aanmaken. Als u deze optie selecteert wordt u gevraagd om incassodatum op te geven:
 <img width="204" height="278" alt="image" src="https://github.com/user-attachments/assets/9e02f791-4616-4730-ba55-782f1cdda134" />
 
 De datum is standaard precies één maand na de vorige incasso, maar kan aangepast worden. 
@@ -25,10 +25,9 @@ Aan de rechterkant worden de incasso's geladen, zoals deze verwerkt geen worden 
 * Totalen: tabel met de totalen en aantallen per type doel, en het totale bedrag dat geïncasseerd gaat worden
 
 
-
-
-
 ## Controleren
 
-Bij het aanmaken van incasso's kunnen een aantal dingen fout gaan. In de tabel met controles
+Bij het aanmaken van incasso's kunnen een aantal dingen fout gaan. In de tabel met controles staan een aantal controle-getallen die kunnen helpen bij het identificeren en oplossen van fouten
+* Nieuw / Gestopt deze maand: laat zien hoeveel wijzigingen er zijn ten opzichte van de vorige maand. Door op de knop "Toon details verschillen" is te zien wie precies erbij gekomen of gestopt is
+* Afwezig in journaal: 
 
