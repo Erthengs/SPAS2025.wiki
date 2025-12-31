@@ -19,7 +19,7 @@ Na selectie worden de incassodatum geladen:
 
 <img width="806" height="484" alt="image" src="https://github.com/user-attachments/assets/d24d81fa-6742-4a79-a3b3-73ac9c6ddf31" />
 
-
+Aan de rechterkant worden de incasso's geladen, aan de linkerkant de totalen en aantallen. 
 
 
 
