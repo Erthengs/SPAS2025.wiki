@@ -9,5 +9,15 @@ Het is ook mogelijk eerder aangemaakte incasso-opdrachten te bekijken en te verw
 
 # Functies
 ## Aanmaken en inzien
+<img width="225" height="205" alt="image" src="https://github.com/user-attachments/assets/a2b70229-9bc1-436e-b225-a6d49964f635" />
+* Rekening: de bankrekening van waaruit de automatische incasso is uitgevoerd. Alleen rekeningen waar de incassant-id en BIC is ingevoerd in Basisadministratie->Bankrekening worden getoond
+* Incasso: hier kunt ueen bestaande incasso openen, indien aanwezig, of een nieuwe incasso aanmaken. Als u deze optie selecteert wordt u gevraagd om incassodatum op te geven:
+<img width="204" height="278" alt="image" src="https://github.com/user-attachments/assets/9e02f791-4616-4730-ba55-782f1cdda134" />
+De datum is standaard precies één maand na de vorige incasso, maar kan aangepast worden. 
+Na selectie worden de incassodatum geladen:
+<img width="244" height="483" alt="image" src="https://github.com/user-attachments/assets/a7932825-7e9a-4bb9-9dac-8c394a1c276e" />
+
+
+
 
 ## Controleren
