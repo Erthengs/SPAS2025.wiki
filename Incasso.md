@@ -19,12 +19,16 @@ Na selectie worden de incassodatum geladen:
 
 <img width="806" height="484" alt="image" src="https://github.com/user-attachments/assets/d24d81fa-6742-4a79-a3b3-73ac9c6ddf31" />
 
-Aan de rechterkant worden de incasso's geladen, aan de linkerkant in een tabel de totalen en aantallen. 
+Aan de rechterkant worden de incasso's geladen, zoals deze verwerkt geen worden in het incassobestand (xml). 
 * Jobnaam: elke incasso krijgt een unieke naam gebaseerd op de datum, die op het bankafschrift getoond wordt en in de administratie herkenbaar is.
 * Toon: standaard worden de incasso-opdrachten getoond zoals deze aan de bank worden aangeboden. Maar u kunt ook de onderliggende journaalposten bekijken, met de herkomst en bestemming van elk bedrag.
+* Totalen: tabel met de totalen en aantallen per type doel, en het totale bedrag dat geïncasseerd gaat worden
 
 
 
 
 
 ## Controleren
+
+Bij het aanmaken van incasso's kunnen een aantal dingen fout gaan. In de tabel met controles
+
