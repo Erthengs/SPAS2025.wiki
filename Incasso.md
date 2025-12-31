@@ -4,7 +4,8 @@ De incassopagina is bedoeld om automatische incassobestanden aan te maken om aan
 <img width="812" height="495" alt="image" src="https://github.com/user-attachments/assets/6e3dba8c-83ca-46c0-8c72-893e3246d91e" />
 
 # Proces
-Elke maand worden alle sponsorbedragen op basis van lopende sponsorcontracten automatisch geincasseerd. Bij het aanmaken van een nieuwe incasso-opdracht geeft u een incassodatum op, en vervolgens worden de incasso's van alle lopende sponsorcontracten met automatische incasso getoond. U kunt deze bewaren en er een bijbehorend incassobestand (xml) mee laten genereren die in de bankomgeving kan worden aangeboden. 
+Elke maand worden alle sponsorbedragen op basis van lopende sponsorcontracten automatisch geincasseerd. Bij het aanmaken van een nieuwe incasso-opdracht geeft u een incassodatum op, en vervolgens worden de incasso's van alle lopende sponsorcontracten met automatische incasso getoond. U kunt deze bewaren (knop ... linksboven) en er een bijbehorend incassobestand (xml) mee laten genereren (knop linksboven). Dit bestand kan in de bankomgeving kan worden geüpload. Tegelijkertijd maakt SPAS journaalposten aan voor de boekhouding.
+
 Het is ook mogelijk eerder aangemaakte incasso-opdrachten te bekijken en te verwijderen, zolang deze nog niet definitief in de boekhouding zijn verwerkt. 
 
 # Functies
@@ -29,5 +30,7 @@ Aan de rechterkant worden de incasso's geladen, zoals deze verwerkt geen worden 
 
 Bij het aanmaken van incasso's kunnen een aantal dingen fout gaan. In de tabel met controles staan een aantal controle-getallen die kunnen helpen bij het identificeren en oplossen van fouten
 * Nieuw / Gestopt deze maand: laat zien hoeveel wijzigingen er zijn ten opzichte van de vorige maand. Door op de knop "Toon details verschillen" is te zien wie precies erbij gekomen of gestopt is
-* Afwezig in journaal: 
+* Afwezig in journaal (alleen bestaande contracten), afwezig in contract, afwijkend bedrag: als er in de basisadministratie contracten gewijzigd worden met terugwerkende kracht ontstaat een mismatch met de journaal boekingen en is de administratie niet meer sluitend. Als hier sprake van is kunt u via de knop "Toon details verschillen" de verschillen zien.
+
+Tenslotte is het mogelijk een xml-bestand in te laten, mocht deze afwijken van de journaalposten. Door deze naar Excel te exporteren kunt verschillen detecteren.
 
