@@ -25,7 +25,7 @@ Na selectie worden de incassodatum geladen:
 
 Aan de rechterkant worden de incasso's geladen, zoals deze verwerkt gaan worden in het incassobestand (xml). 
 * **Jobnaam**: elke incasso krijgt een unieke naam gebaseerd op de datum, die op het bankafschrift getoond wordt en in de administratie herkenbaar is.
-* **Toon**: standaard worden de incasso-opdrachten getoond zoals deze aan de bank worden aangeboden. Maar u kunt ook de onderliggende journaalposten bekijken, met de herkomst en bestemming van elk bedrag.
+* **Toon**: standaard worden de incasso-opdrachten getoond zoals deze aan de bank worden aangeboden. Maar u kunt ook de onderliggende journaalposten bekijken, met de herkomst (sponosr) en bestemming (gesponsorde) van elk afzonderlijk sponsorbedrag.
 * **Totalen**: tabel met de totalen en aantallen per type doel, en het totale bedrag dat geïncasseerd gaat worden
 
 Bij het aanmaken van incasso's kunnen een aantal dingen fout gaan. In de tabel met controles staan een twee controle-getallen.
