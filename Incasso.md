@@ -28,7 +28,7 @@ Aan de rechterkant worden de incasso's geladen, zoals deze verwerkt geen worden 
 * **Toon**: standaard worden de incasso-opdrachten getoond zoals deze aan de bank worden aangeboden. Maar u kunt ook de onderliggende journaalposten bekijken, met de herkomst en bestemming van elk bedrag.
 * **Totalen**: tabel met de totalen en aantallen per type doel, en het totale bedrag dat geïncasseerd gaat worden
 
-Bij het aanmaken van incasso's kunnen een aantal dingen fout gaan. In de tabel met controles staan een vijftal controle-getallen die kunnen helpen bij het identificeren en oplossen van problemen.
+Bij het aanmaken van incasso's kunnen een aantal dingen fout gaan. In de tabel met controles staan een twee controle-getallen.
 * **Nieuw deze maand**: laat zien hoeveel nieuwe incasso's er zijn bijgekomen ten opzichte van de vorige maand.
 * **Gestopt deze maand**: toont welke incasso's sinds vorige maand gestopt zijn 
 Middels de knop <img width="146" height="30" alt="image" src="https://github.com/user-attachments/assets/df35dd5d-3ab3-4cd3-9542-d9f50152cf00" /> is te zien welke incasso erprecies bij gekomen of gestopt zijn.
