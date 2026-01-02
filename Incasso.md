@@ -37,8 +37,9 @@ Middels de knop <img width="146" height="30" alt="image" src="https://github.com
 Tenslotte is het mogelijk een xml-bestand in te laden, mocht deze afwijken van de journaalposten. Door deze naar Excel te exporteren kunt u verschillen detecteren.
 
 ## Controleren bestaande incasso's
-Als een incasso eenmaal is opgeslagen en/of uitgeprint krijgt deze de <img width="94" height="20" alt="image" src="https://github.com/user-attachments/assets/2857b039-0394-40f6-90d7-e42437a25200" />
+Als een incasso eenmaal is opgeslagen en/of uitgeprint krijgt deze de <img width="94" height="20" alt="image" src="https://github.com/user-attachments/assets/2857b039-0394-40f6-90d7-e42437a25200" />.
 Het is niet mogelijk iets aan te passen, maar de incasso kan wel gecontroleerd worden. Dit is bijvoorbeeld nodig als er in de tussentijd in het contract wijzigingen hebben plaatsgevonden. Dit wordt ondersteund via een aantal automatische controles:
+
 <img width="219" height="187" alt="image" src="https://github.com/user-attachments/assets/535d4122-44e3-4f04-973b-179ac13d4742" />
 
 De mismatch wordt rood/vet gemarkeerd, welke incasso niet kloppen zijn zichtbaar in 
