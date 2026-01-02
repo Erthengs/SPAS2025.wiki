@@ -55,6 +55,7 @@ Bestaande incasso's met
 Dit kan alleen als de incasso nog niet door de bank verwerkt is. Is dat wel het geval dan krijgt de incasso de 
 <img width="110" height="17" alt="image" src="https://github.com/user-attachments/assets/acfeb584-2963-49ba-8e01-837f3bd7bb4c" />. In dat geval kan de incasso alleen nog maar geanalyseerd worden. Eventuele problemen moeten via beheer worden opgelost. 
 
-
+## Inzien van xml's 
+Om het vergelijken van het eindproduct, de xml, met SPAS makkelijker te maken is het nu ook mogelijk deze in te laden in de SPAS-tabel (de omgekeerde richting dus) via de knop <img width="146" height="26" alt="image" src="https://github.com/user-attachments/assets/af094bc3-0f96-4ebc-9451-e3cd4771ccd5" />. Er is (nog) geen logica geïmplementeerd om eventuele verschillen te identificeren (zoals wel het geval is tussen berekende en opgeslagen incasso's binnen SPAS). Wel kan deze nu via de Excel-knop geexporteerd worden
 
 
