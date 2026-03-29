@@ -1,4 +1,9 @@
-## Huidige versie: 3.104 (15-8-2025)
+## Huidige versie: 3.2 (29-3-2025)
+* Incasso-functionaliteit aangepast
+* Uitkeringen: fout opgelost waarbij een wisselkoers met decimalen niet werd doorgevoerd in de lijsten
+
+_**Versie 3.104 is nog beschikbaar in de map C:\Users\WernerHorlingsCLMBS\Dropbox\HulpoosteuropaTexel\SPAS2\Previous versions\zo 29-03-2026**_
+
 ### Versie 3.104 Bug fixes
 * Bug bij het opslaan van een nieuw contract opgelost
 ### Versie 3.103 Bug fixes
