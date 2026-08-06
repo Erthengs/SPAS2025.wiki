@@ -19,11 +19,11 @@ It has the following functionality:
 |date|Datum||
 |credit|Bedrag|if positive|
 |debit|Bedraf|if negative|
-|iban2|||
-|name|||
-|code|||
-|description|||
-||||
+|name|Naam tegenpartij||
+|iban2|Tegenrekening IBAN/BBAN||
+|code|Code||
+|description|"Omschrijving-1","Omschrijving-2","Omschrijving-3","Reden retour"|Concat, remove double spacing|
+
 ||||
 
 
