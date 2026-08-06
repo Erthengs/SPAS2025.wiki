@@ -23,7 +23,6 @@ It has the following functionality:
 |iban2|Tegenrekening IBAN/BBAN||
 |code|Code||
 |description|"Omschrijving-1","Omschrijving-2","Omschrijving-3","Reden retour"|Concat, remove double spacing|
-
 ||||
 
 
