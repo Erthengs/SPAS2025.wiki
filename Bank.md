@@ -23,7 +23,4 @@ This mapping table contains a csv mapping from the Rabobank, but should be expan
 |name|Rabo|Naam tegenpartij|
 |iban2|Rabo|Tegenrekening IBAN/BBAN|
 |code|Rabo|Code|
-|description|Rabo|"Omschrijving-1","Omschrijving-2","Omschrijving-3","Reden retour"|Concat, remove unnecesary spaces|
-
-
-
+|description|Rabo|"Batch ID","Omschrijving-1","Omschrijving-2","Omschrijving-3","Reden retour"|Concat, remove unnecesary spaces|
