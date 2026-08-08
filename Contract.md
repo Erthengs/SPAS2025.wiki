@@ -1,0 +1,2 @@
+Een `contract` is een afspraak tussen één sponsor (`relatie`) en één gesponsorde (`doel`) met een altijd een ingangsdatum en soms een einddatum. 
+Een contract kan meerdere versie hebben, als er een bedrag of de incassowijze verandert.
