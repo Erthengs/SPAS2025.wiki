@@ -1,4 +1,4 @@
 # Gebruikershandleiding
-## Basisadministratie
-## Bank
-## Incasso
+  Basisadministratie
+  Bank
+  Incasso
