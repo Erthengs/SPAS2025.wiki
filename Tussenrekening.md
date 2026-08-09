@@ -1,4 +1,4 @@
-Soms zijn uitbetalingen niet exact gelijk aan de uitkeringslijst of andere bestemmingsuitgave, bijvoorbeeld bij vooruitbetalingen, overschrijvingen of contante opnames van ronde bedragen -die niet exact overeenkomen met uitkeringslijsten of andere bestemmingsuitgaven. In dit geval is een **tussenrekening** nodig. 
+Soms zijn uitbetalingen niet exact gelijk aan de uitkeringslijst of andere bestemmingsuitgave, bijvoorbeeld bij vooruitbetalingen, overschrijvingen of contante opnames van ronde bedragen -die niet exact overeenkomen met uitkeringslijsten of andere bestemmingsuitgaven. In dit geval is een ***tussenrekening*** nodig. 
 
 Aan de pluszijde worden de uitkeringen of andere giften t.b.v. de hulpverlening (bijvoorbeeld huurverleningsreizen) geboekt als verplichtingen, aan de minzijde worden de betalingen afgeboekt, waarmee aan de verplichting voldaan wordt. Het gemiddelde saldo moet altijd 0 zijn. 
 
