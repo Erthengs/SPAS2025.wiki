@@ -2,18 +2,16 @@ Startpagina
 Gebruikershandleiding  
 - Basisadministratie 
    - [Contract](https://github.com/Erthengs/SPAS2025/wiki/Contract)
-   - Bank
-   - Incasso
+   - Relatie
+   - Doel
+   - Contactpersoon
+   - Account
+- Bank
+- Incasso
 - [Werking Tussenrekening](https://github.com/Erthengs/SPAS2025/wiki/Tussenrekening)
 
 Technische handleiding
 - Structuur van het programma
 - Bank
-  - Importeren van banktransacties 
-
-- First item
-- Second item
-- Third item
-    - Indented item
-    - Indented item
-- Fourth item
+    - Importeren van banktransacties 
+    - Categoriseren van banktransactie
