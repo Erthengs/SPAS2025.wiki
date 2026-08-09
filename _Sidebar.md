@@ -1,5 +1,5 @@
 [Startpagina](https://github.com/Erthengs/SPAS2025/wiki/SPAS:-Inleiding)  
-[Stappenplan](https://github.com/Erthengs/SPAS2025/wiki/Stappenplan-(Maandelijks))
+[Stappenplan](https://github.com/Erthengs/SPAS2025/wiki/Stappenplan-(Maandelijks)).  
 Gebruikershandleiding  
 - Basisadministratie 
    - [Contract](https://github.com/Erthengs/SPAS2025/wiki/Contract)
