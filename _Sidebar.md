@@ -15,4 +15,4 @@ Technische handleiding
 - Structuur van het programma
 - Bank
     - Importeren van banktransacties 
-    - Categoriseren van banktransactie
+    - Categoriseren van banktransacties
