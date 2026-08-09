@@ -1,4 +1,5 @@
 [Startpagina](https://github.com/Erthengs/SPAS2025/wiki/SPAS:-Inleiding)  
+[Stappenplan]
 Gebruikershandleiding  
 - Basisadministratie 
    - [Contract](https://github.com/Erthengs/SPAS2025/wiki/Contract)
