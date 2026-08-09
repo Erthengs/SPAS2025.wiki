@@ -9,7 +9,7 @@ Er wordt alleen via een vaste bankrekening gewerkt, eventuele contante giften wo
 
 2. Toewijzen van giften aan doelen
 
-Soms is dit gecombineerd met het ontvangen van giften, zoals bij automatische incasso, of via categorisering van banktransacties. Giften zonder een concrete bestemming komen in een fonds, van waaruit het team giften aan doelen toewijst. 
+Soms is dit gecombineerd met het ontvangen van giften, zoals bij automatische incasso, of via automatische categorisering van banktransacties. Giften zonder een concrete bestemming komen in een fonds, van waaruit het team giften aan doelen toewijst. 
 
 3. Uitkering voorbereiden
 
