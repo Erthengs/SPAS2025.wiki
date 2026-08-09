@@ -20,4 +20,4 @@ Dit gebeurt via een lijst met bedragen per begunstigde doel, per ontvanger, door
 Uitbetaling vindt plaats door overschrijving van het exacte totaalbedrag per formulier aan de contactpersoon, die aan de hand van de lijst elke gift door de begunstigde laat aftekenen. Op deze wijze is de hele keten transparent, elke gift kan getraceerd worden tot aan uitbetaling aan de begunstigde.
 
 
-Soms zijn uitbetalingen niet exact gelijk aan de uitkeringslijst of andere bestemmingsuitgave (bijvoorbeeld bij vooruitbetalingen, overschrijvingen of contante opnames van ronde bedragen -die niet exact overeenkomen met uitkeringslijsten of andere bestemmingsuitgave. In dit geval is een **tussenrekening** nodig.
+Soms zijn uitbetalingen niet exact gelijk aan de uitkeringslijst of andere bestemmingsuitgave (bijvoorbeeld bij vooruitbetalingen, overschrijvingen of contante opnames van ronde bedragen -die niet exact overeenkomen met uitkeringslijsten of andere bestemmingsuitgave. In dit geval is een [tussenrekening](https://github.com/Erthengs/SPAS2025/wiki/Tussenrekening) nodig.
