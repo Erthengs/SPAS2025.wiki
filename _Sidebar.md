@@ -1,6 +1,6 @@
 Startpagina.  
 Gebruikershandleiding.  
-- Basisadministratie
+- Basisadministratie 
  - [Contract](https://github.com/Erthengs/SPAS2025/wiki/Contract)
  - Bank
  - Incasso
