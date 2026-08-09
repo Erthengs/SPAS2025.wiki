@@ -14,5 +14,5 @@ Gebruikershandleiding
 Technische handleiding
 - Structuur van het programma
 - Bank
-    - Importeren van banktransacties 
+    - [Importeren van banktransacties](https://github.com/Erthengs/SPAS2025/wiki/Bank)
     - Categoriseren van banktransacties
