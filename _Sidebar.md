@@ -1,7 +1,5 @@
-Startpagina
-
-Gebruikershandleiding
-
+Startpagina. 
+Gebruikershandleiding. 
  * Basisadministratie
 * [Contract](https://github.com/Erthengs/SPAS2025/wiki/Contract)
  * Bank
@@ -10,5 +8,6 @@ Gebruikershandleiding
 
 Technische handleiding
 * Structuur van het programma
-* Bank
- * * Importeren van banktransacties 
+- Bank
+  - Importeren van banktransacties 
+
