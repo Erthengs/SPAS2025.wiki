@@ -13,7 +13,10 @@ Dit gebeurt via een lijst met bedragen per begunstigde doel, per ontvanger, door
 
 4. Uitbetaling
 
-Dit kan door overschrijving van het exacte totaalbedrag per formulier. Soms is dat niet mogelijk, bijvoorbeeld bij vooruitbetalingen. In dit geval is een **tussenrekening** nodig. 
+Uitbetaling vindt plaats door overschrijving van het exacte totaalbedrag per formulier aan de contactpersoon, die aan de hand van de lijst elke gift door de begunstigde laat aftekenen. Op deze wijze is de hele keten transparent, elke gift kan getraceerd worden tot aan uitbetaling aan de begunstigde.
+
+
+Soms zijn uitbetalingen niet exact gelijk aan de uitkeringslijst of andere bestemmingsuitgave (bijvoorbeeld bij vooruitbetalingen, overschrijvingen of contante opnames van ronde bedragen -die niet exact overeenkomen met uitkeringslijsten of andere bestemmingsuitgave. In dit geval is een **tussenrekening** nodig. Aan de pluszijde worden de uitkeringen of andere giften t.b.v. de hulpverlening (bijvoorbeeld huurverleningsreizen) hierop geboekt, aan de andere min-zijde worden de betalingen afgeboekt. Het gemiddelde saldo moet altijd 0 zijn. 
 
 
 
