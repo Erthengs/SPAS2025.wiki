@@ -8,4 +8,4 @@ Gebruikershandleiding
 Technische handleiding
 * Structuur van het programma
 * Bank
- * Importeren van benefactor
+ * * Importeren van banktransacties 
