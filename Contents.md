@@ -1,3 +1,0 @@
-Home
-Gebruikerhandleiding
-Technische documentatie
