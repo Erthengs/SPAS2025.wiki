@@ -4,10 +4,10 @@ Aan de pluszijde worden de uitkeringen of andere giften t.b.v. de hulpverlening 
 
 Een tussenrekening moet goed bewaakt worden om de transparantie te garanderen. Bij het gebruik van een tussenrekening spelen een aantal vragen, met in het verlengde daarvan optimale ondersteuning van SPAS. 
 
-#### Boekingen op een tussenrekening  
+## Boekingen op een tussenrekening  
 Uitbetalingen zijn goed herkenbaar in de banktransacties en kunnen als zodanig gecategoriseerd worden. Anders is dat aan de pluszijde. Bij het maken van een uitkeringslijst ontstaat een verplichting waarvan op voorhand nog niet duidelijk hoeft te zijn hoe die gaat worden ingelost: via een directe overboeking (directe matching met betreffende banktransactie) of indirect (als onderdeel van een grotere uitbetaling). Alleen in het laatste geval is er sprake van een tussenrekening. 
 
-#### Bewaking van de tussenrekening. 
+## Bewaking van de tussenrekening. 
 Hoe faciliteer je bewaking van de tussenrekening? Deze zal constant fluctueren, maar het gemiddelde saldo moet over een bepaalde periode altijd 0 zijn. Kan SPAS ondersteunen door bijvoorbeeld alerts en (grafische) analyse van het saldo?
 
 
