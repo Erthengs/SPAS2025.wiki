@@ -1,5 +1,4 @@
 Startpagina
-
 Gebruikershandleiding
 
  * Basisadministratie
