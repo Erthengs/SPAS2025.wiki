@@ -7,7 +7,7 @@ Gebruikershandleiding
    - Contactpersoon
    - Account
 - Bank
-- Incasso
+- [Incasso](https://github.com/Erthengs/SPAS2025/wiki/Incasso)
 - [Werking Tussenrekening](https://github.com/Erthengs/SPAS2025/wiki/Tussenrekening)
 
 Technische handleiding
