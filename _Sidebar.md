@@ -9,6 +9,7 @@ Gebruikershandleiding
    - Account
 - Bank
 - [Incasso](https://github.com/Erthengs/SPAS2025/wiki/Incasso)
+- Uitkering
 - [Werking Tussenrekening](https://github.com/Erthengs/SPAS2025/wiki/Tussenrekening)
 
 Technische handleiding
