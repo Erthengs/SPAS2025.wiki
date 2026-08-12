@@ -1,3 +1,9 @@
+## Huidige versie: 3.3 (12-8-2026)
+* Contractadministratieproblemen opgelost; wijziging van automatische incasso vereist een nieuwe versie. Budgetten worden automatisch op basis van het contract geactualiseerd
+* Invoer van banktransacties: tolerant gemaakt voor csv-formats. Mapping via een nieuwe tabel
+* Nieuwe tabpagina: Tussenrekeningen. Matching vindt niet meer plaats via splitsing van banktransacties, maar via nieuwe functionaliteit die ook analyse en monitor biedt.
+* Incasso: bug bij het berekenen van totalen opgelost
+
 ## Huidige versie: 3.2 (29-3-2025)
 * Incasso-functionaliteit aangepast
 * Uitkeringen: fout opgelost waarbij een wisselkoers met decimalen niet werd doorgevoerd in de lijsten
