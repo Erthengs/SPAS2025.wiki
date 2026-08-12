@@ -10,7 +10,7 @@ Gebruikershandleiding
 - Bank
 - [Incasso](https://github.com/Erthengs/SPAS2025/wiki/Incasso)
 - [Uitkering](https://github.com/Erthengs/SPAS2025/wiki/Uitkering)
-- [Werking Tussenrekening](https://github.com/Erthengs/SPAS2025/wiki/Tussenrekening)
+- [Tussenrekening](https://github.com/Erthengs/SPAS2025/wiki/Tussenrekening)
 
 Technische handleiding
 - Structuur van het programma
