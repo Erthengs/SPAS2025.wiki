@@ -7,8 +7,20 @@ Een tussenrekening moet goed bewaakt worden om de transparantie te garanderen. B
 ## Boekingen op een tussenrekening  
 Uitbetalingen zijn goed herkenbaar in de banktransacties en kunnen als zodanig gecategoriseerd worden. Anders is dat aan de pluszijde. Bij het maken van een uitkeringslijst ontstaat een verplichting waarvan op voorhand nog niet duidelijk hoeft te zijn hoe die gaat worden ingelost: via een directe overboeking (directe matching met betreffende banktransactie) of indirect (als onderdeel van een grotere uitbetaling). Alleen in het laatste geval is er sprake van een tussenrekening. 
 
+Voor het verwerkingen van boekingen op de tussenrekening bestaat een speciaal scherm:
+
+<img width="837" height="499" alt="image" src="https://github.com/user-attachments/assets/7d0a1f77-4945-4c13-ac6f-bc5f94ff095b" />
+
+Er zijn twee soorten posten voor een tussenrekening
+* Opoenstaande uitkeringslijsten (waarvoor geen specifieke banktransactie plaatsvindt). Selecteer deze en klik op de button `>>> naar tussenrekening >>>`. Na bevestinging vindt de boeking plaats en kan de uitkering niet meer aangepast of verwijderd worden.
+* Andere uitgaven die niet door een specifieke bankoverschrijving gedekt worden, zoals reiskosten. Kies hiervoor het betreffende account, het bedrag en de boekingsdatum, en vermeld bij de toelichting om wat voor een betaling het gaat en welke stukken (bonnen, facturen) er tegenover staan. Klik vervolgens op de button `>>> naar tussenrekening >>>`. Na bevestinging vindt de boeking plaats en kan de uitkering niet meer aangepast of verwijderd worden.
+
 ## Bewaking van de tussenrekening. 
-Hoe faciliteer je bewaking van de tussenrekening? Deze zal constant fluctueren, maar het gemiddelde saldo moet over een bepaalde periode altijd 0 zijn. Kan SPAS ondersteunen door bijvoorbeeld alerts en (grafische) analyse van het saldo?
+Voor een tussenrekening is bewaking van groot belang. Het uiteindelijke saldo moet 0 zijn, en mag niet te veel afwijken. Kandidaatposten mogen niet te lang openstaan. Hiervoor is een speciaal analysescherm die de aandachtspunten toont
+
+<img width="837" height="493" alt="image" src="https://github.com/user-attachments/assets/027af779-73f3-44da-bf4e-4272f4ee93c6" />
+
+
 
 
 
