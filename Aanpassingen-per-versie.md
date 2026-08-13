@@ -2,8 +2,10 @@
 * Contractadministratieproblemen opgelost; wijziging van automatische incasso vereist een nieuwe versie. Budgetten worden automatisch op basis van het contract geactualiseerd
 * Invoer van banktransacties: tolerant gemaakt voor csv-formats. Mapping via een nieuwe tabel
 * Nieuwe tabpagina: Tussenrekeningen. Matching vindt niet meer plaats via splitsing van banktransacties, maar via nieuwe functionaliteit die ook analyse en monitor biedt.
-* Incasso: bug bij het berekenen van totalen opgelost.
 * Helpbutton in rechterbovenhoek is nu contextueel, en er zijn links toegevoegd van nieuwe helppagina's op de Wiki.
+* Diverse bugs opgelost
+   * Incasso: bug bij het berekenen van totalen opgelost.
+   * Uitkering e.a.: voorkomen dat edit mode actief werd zonder wijziging
 
 ## Huidige versie: 3.2 (29-3-2025)
 * Incasso-functionaliteit aangepast
