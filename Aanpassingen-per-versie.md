@@ -1,5 +1,5 @@
 ### Huidige versie: 3.3.1 (16-8-2026)
-* Beheer vvan accounts vernieuwd
+* Beheer van accounts vernieuwd
 * Bug met einddatum contracten opgelost 
 
 
