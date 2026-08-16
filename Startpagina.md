@@ -2,8 +2,7 @@
 
 SPAS staat voor SPonsor Administratie Systeem en helpt bij het uitvoeren van hulpverlening aan concrete goede doelen. Het globaal overzicht hoe SPAS eruitziet:
 
-<img width="720" height="336" alt="image" src="https://github.com/user-attachments/assets/161d4c67-c15a-4ddc-b4b4-2acac2d358db" />
-
+<img width="1204" height="595" alt="image" src="https://github.com/user-attachments/assets/b28d8d86-a325-4a24-97ae-235e29302d6a" />
 
 ## Kernproces
 Het kernproces kent elke maand de volgende activiteiten:
