@@ -1,9 +1,15 @@
 # Wat is SPAS?
 
-SPAS start voor SPonsor Administratie Systeem en helpt bij het uitvoeren van hulpverlening aan concrete goede doelen.
+SPAS staat voor SPonsor Administratie Systeem en helpt bij het uitvoeren van hulpverlening aan concrete goede doelen. Het globaal overzicht hoe SPAS eruitziet:
 
-De procesketen bestaat uit de volgende onderdelen: 
-1. Ontvangen van giften van donateurs via de bank.
+<img width="772" height="337" alt="image" src="https://github.com/user-attachments/assets/ddb0c61c-cc62-472b-8540-07ead8db2182" />
+
+
+## Kernproces
+Het kernproces bestaat uit de volgende onderdelen: 
+### Opstellen van de incasso-opdracht voor automatische incasso voor de bank
+### Verwerken van giften van donateurs en toewijzen ervan aan bestemmingsdoelen.
+### Op
 
 Er wordt alleen via een vaste bankrekening gewerkt, eventuele contante giften worden op de rekening gestort en van de nodige toelichting voorzien.
 
