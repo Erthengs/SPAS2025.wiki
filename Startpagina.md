@@ -2,14 +2,14 @@
 
 SPAS staat voor SPonsor Administratie Systeem en helpt bij het uitvoeren van hulpverlening aan concrete goede doelen. Het globaal overzicht hoe SPAS eruitziet:
 
-<img width="772" height="337" alt="image" src="https://github.com/user-attachments/assets/ddb0c61c-cc62-472b-8540-07ead8db2182" />
+<img width="720" height="336" alt="image" src="https://github.com/user-attachments/assets/161d4c67-c15a-4ddc-b4b4-2acac2d358db" />
 
 
 ## Kernproces
 Het kernproces bestaat uit de volgende onderdelen: 
-### Opstellen van de incasso-opdracht voor automatische incasso voor de bank
-### Verwerken van giften van donateurs en toewijzen ervan aan bestemmingsdoelen.
-### Op
+### 1. Opstellen van de incasso-opdracht voor automatische incasso voor de bank
+### 2. Verwerken van giften van donateurs en toewijzen ervan aan bestemmingsdoelen.
+### 3. Op
 
 Er wordt alleen via een vaste bankrekening gewerkt, eventuele contante giften worden op de rekening gestort en van de nodige toelichting voorzien.
 
