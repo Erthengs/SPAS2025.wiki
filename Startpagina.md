@@ -6,24 +6,18 @@ SPAS staat voor SPonsor Administratie Systeem en helpt bij het uitvoeren van hul
 
 
 ## Kernproces
-Het kernproces bestaat uit de volgende onderdelen: 
-### 1. Opstellen van de incasso-opdracht voor automatische incasso voor de bank
-### 2. Verwerken van giften van donateurs en toewijzen ervan aan bestemmingsdoelen.
-### 3. Op
+Het kernproces kent elke maand de volgende activiteiten:
+### 1. Opstellen van de incasso-opdracht
+Op basis van de sponsorcontracten met automatische incasso wordt een xml-bestand aangemaakt dat in de bank omgeving geüpload wordt
+### 2. Verwerken van giften aan doelen.
+De banktransacties worden gedownload als csv-bestand en geïmporteerd, en vervolgens wordt elke transactie (grotendeels geautomatiseerd) gecategoriseerd, dat wil zeggen gekoppeld aan het account, bij voorbeeld van een doel. Giften zonder een concrete bestemming komen in een fonds, van waaruit het team giften aan doelen toewijst op basis van noodzaak.
+### 3. Opstellen  aan CP
+Elk bestemmingsdoel is toegewezen aan een lokale contactpersoon die ervoor zorgt deze deze de gift ontvangt. Dit doet hij/zij op basis van een uitkeringslijst. 
 
 Er wordt alleen via een vaste bankrekening gewerkt, eventuele contante giften worden op de rekening gestort en van de nodige toelichting voorzien.
 
-2. Toewijzen van giften aan doelen
-
-Soms is dit gecombineerd met het ontvangen van giften, zoals bij automatische incasso, of via automatische categorisering van banktransacties. Giften zonder een concrete bestemming komen in een fonds, van waaruit het team giften aan doelen toewijst. 
-
-3. Uitkering voorbereiden
-
-Dit gebeurt via een lijst met bedragen per begunstigde doel, per ontvanger, doorgaans de contactpersonen die voor verder distributie van de giften zorgen.
-
-4. Uitbetaling
+### 4. Verrichten van betalingen aan de contactpersonen
 
 Uitbetaling vindt plaats door overschrijving van het exacte totaalbedrag per formulier aan de contactpersoon, die aan de hand van de lijst elke gift door de begunstigde laat aftekenen. Op deze wijze is de hele keten transparent, elke gift kan getraceerd worden tot aan uitbetaling aan de begunstigde.
-
 
 Soms zijn uitbetalingen niet exact gelijk aan de uitkeringslijst of andere bestemmingsuitgave (bijvoorbeeld bij vooruitbetalingen, overschrijvingen of contante opnames van ronde bedragen -die niet exact overeenkomen met uitkeringslijsten of andere bestemmingsuitgave. In dit geval is een [tussenrekening](https://github.com/Erthengs/SPAS2025/wiki/Tussenrekening) nodig.
