@@ -1,4 +1,4 @@
-[Startpagina](https://github.com/Erthengs/SPAS2025/wiki/SPAS:-Inleiding)  
+[Startpagina](https://github.com/Erthengs/SPAS2025/wiki/Startpagina)  
 [Stappenplan](https://github.com/Erthengs/SPAS2025/wiki/Stappenplan-(Maandelijks)).  
 Gebruikershandleiding  
 - Basisadministratie 
