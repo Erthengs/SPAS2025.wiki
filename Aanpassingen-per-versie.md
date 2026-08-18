@@ -1,6 +1,7 @@
-### Huidige versie: 3.3.1 (16-8-2026)
+### Huidige versie: 3.3.2 (18-8-2026)
 * Beheer van accounts vernieuwd
 * Bug met einddatum contracten opgelost 
+* Issues [#11](https://github.com/Erthengs/SPAS2025/issues/11), [#12](https://github.com/Erthengs/SPAS2025/issues/12) en [#13](https://github.com/Erthengs/SPAS2025/issues/13) opgelost
 
 
 ### versie: 3.3 (12-8-2026)
