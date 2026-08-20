@@ -13,7 +13,11 @@ Voor het verwerkingen van boekingen op de tussenrekening bestaat een speciaal sc
 
 Er zijn twee soorten posten voor een tussenrekening
 * Opoenstaande uitkeringslijsten (waarvoor geen specifieke banktransactie plaatsvindt). Selecteer deze en klik op de button `>>> naar tussenrekening >>>`. Na bevestinging vindt de boeking plaats en kan de uitkering niet meer aangepast of verwijderd worden.
-* Andere uitgaven die niet door een specifieke bankoverschrijving gedekt worden, zoals reiskosten. Kies hiervoor het betreffende account, het bedrag en de boekingsdatum, en vermeld bij de toelichting om wat voor een betaling het gaat en welke stukken (bonnen, facturen) er tegenover staan. Klik vervolgens op de button `>>> naar tussenrekening >>>`. Na bevestinging vindt de boeking plaats en kan de uitkering niet meer aangepast of verwijderd worden.
+* Andere uitgaven die niet door een specifieke bankoverschrijving gedekt worden, zoals reiskosten. 
+
+<img width="263" height="209" alt="image" src="https://github.com/user-attachments/assets/a2d62d7d-9bd3-4dbf-a216-15e62fb02f6f" />
+
+Kies hiervoor het betreffende account, het bedrag en de boekingsdatum, en vermeld bij de toelichting om wat voor een betaling het gaat en welke stukken (bonnen, facturen) er tegenover staan. Klik vervolgens op de button `>>> naar tussenrekening >>>`. Na bevestinging vindt de boeking plaats en kan de uitkering niet meer aangepast of verwijderd worden.
 
 ## Bewaking van de tussenrekening. 
 Voor een tussenrekening is bewaking van groot belang. Het uiteindelijke saldo moet 0 zijn, en mag niet te veel afwijken. Kandidaatposten mogen niet te lang openstaan. Hiervoor is een speciaal analysescherm die de aandachtspunten toont
