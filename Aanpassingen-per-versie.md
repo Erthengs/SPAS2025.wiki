@@ -1,4 +1,4 @@
-### Huidige versie: 3.3.2 (20-8-2026)
+### Huidige versie: 3.3.3 (20-8-2026)
 * Bug in tabpagina "Tussenrekening" opgelost
 
 
