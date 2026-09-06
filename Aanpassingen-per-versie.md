@@ -1,4 +1,10 @@
-### Huidige versie: 3.3.3 (20-8-2026)
+### Huidige versie: 3.4 (6-9-2026)
+* Nieuwe look & Feel en 3-tier architectuur voor basisadministratie
+   * Navigatie via een boomstructuur
+   * Mogelijkheid om na toevoegen van relatie/doel er direct een contract voor aan te maken
+* issue met het importeren van banktransacties opgelost
+
+### Versie: 3.3.3 (20-8-2026)
 * Bug in tabpagina "Tussenrekening" opgelost
 
 
