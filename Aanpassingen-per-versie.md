@@ -1,4 +1,7 @@
-### Huidige versie: 3.4.2 (16-9-2026)
+### Huidige versie: 3.4.3 (22-9-2026)
+* Hotfixes voor issues #27 en #28 
+
+### Versie: 3.4.2 (16-9-2026)
 * Issues #25 en #26 opgelost
 
 ### Versie: 3.4.1 (13-9-2026)
